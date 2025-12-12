@@ -1,0 +1,46 @@
+SATIŞ VERİSİ ANALİZ RAPORU
+==============================
+
+TEMEL METRİKLER
+Toplam Ciro: 46300
+Ortalama Ürün Fiyatı: 4230.0
+Toplam Sipariş Sayısı: 10
+
+==============================
+
+ÜRÜN BAZLI SATIŞLAR (Toplam)
+Product
+Laptop            25000
+Kahve Makinesi     6000
+Kulaklık           3600
+Blender            3500
+Ayakkabı           2500
+Pantolon           1800
+Mouse              1500
+Klavye             1200
+Tişört             1200
+
+==============================
+
+KATEGORİ BAZLI SATIŞLAR (Toplam)
+Category
+Elektronik     31300
+Ev Aletleri     9500
+Giyim           5500
+
+==============================
+
+GÜNLÜK SATIŞLAR (Toplam)
+OrderDate
+2024-01-05    25000
+2024-01-06     2200
+2024-01-07     1200
+2024-01-08     8500
+2024-01-09     3600
+2024-01-10     5300
+2024-01-11      500
+==============================
+
+- En çok gelir getiren ürün: Laptop (25000)
+- En çok gelir getiren kategori: Elektronik (31300)
+- En yüksek satış yapılan gün: 2024-01-05 (25000)
